@@ -1,1 +1,2 @@
-print("Hello world")
+print("bar")
+print("bar")
